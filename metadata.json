@@ -1,0 +1,6 @@
+{
+  "name": "Pasar Mini Cikgu Syazwan Samsol",
+  "description": "Permainan simulasi pengurusan pasar mini 3D yang comel — susun rak, pesan barang borong, layan pelanggan di kaunter, dan jaga kucing kedai anda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
